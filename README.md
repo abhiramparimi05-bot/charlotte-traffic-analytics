@@ -465,8 +465,7 @@ This includes documentation for:
 ## 13. Contact Information
 
 **Abhi (Abhiram) Parimi — Data Collection**  
-aparimi@charlotte.edu
-
+abhiramparimi05@gmail.com
 **Omar Osman — Data Preparation**  
 oosman2@charlotte.edu
 
