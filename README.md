@@ -8,7 +8,8 @@
 - Justin Yip — Machine Learning
 - Abhi (Abhiram) Parimi — Data Collection
 
-**Repository:** https://github.com/abhiramparimi05-bot/charlotte-traffic-analytics
+**Repository:** https://github.com/abhiramparimi05-bot/charlotte-traffic-analytics  
+**Original group repository:** https://github.com/abhiramparimi05-bot/charlotte-traffic
 
 ## 1. Project Overview
 
